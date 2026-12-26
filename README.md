@@ -1,4 +1,4 @@
-# Athenous for Reddit Ads
+# Reddit Ads Optimizer - Athenous
 
 Reddit ads: account review, community targeting and ad copy that fits the community. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
