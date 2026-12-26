@@ -2,12 +2,12 @@
   "name": "athenous-reddit-ads",
   "displayName": "Athenous for Reddit Ads",
   "version": "1.0.0",
-  "description": "Reddit ads: account review, community targeting and ad copy that fits the community. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Reddit.",
+  "description": "Reddit ads: account review, community targeting and ad copy that fits the community. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Reddit.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
   },
-  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-reddit-ads",
+  "homepage": "https://athenous.io/integrations/mcp/claude/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-reddit-ads",
   "documentationUrl": "https://github.com/Athenous/athenous-reddit-ads#readme",
   "supportUrl": "https://athenous.io/contact/",
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
